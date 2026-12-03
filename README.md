@@ -25,6 +25,12 @@
 - Smart Vision & Media Lab
 - https://sites.google.com/view/csi2267svm/
 
+- ### Undergraduate Researcher
+- 2026.9 ~ Present
+- VisAGI lab
+- https://visagi.uos.ac.kr/
+
+
 ## Skills
 
 [![My Skills](https://skillicons.dev/icons?i=cpp,python,pytorch)](https://skillicons.dev)
