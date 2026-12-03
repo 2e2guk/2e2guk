@@ -8,6 +8,7 @@
 - Multimodal AI
 - VLM, VLP
 - Image-text retrieval, VQA
+- Tactile-based Robot manipulation
 
 ## Participation
 
